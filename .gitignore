@@ -3,9 +3,6 @@
 # ============================================
 
 # Environment and Credentials
-.env
-.env.local
-.env.production
 .env.deployment.credentials
 *.credentials
 deployment-info.txt
@@ -46,7 +43,6 @@ out/
 
 # IDEs and Editors
 .idea/
-.vscode/
 *.sublime-workspace
 *.sublime-project
 *.swp
@@ -133,3 +129,7 @@ apps/api/alembic/versions/*.pyc
 
 # Lock files (keep package-lock.json and pnpm-lock.yaml)
 yarn.lock
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
